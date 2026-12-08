@@ -1,5 +1,10 @@
 # .NET 8 Upgrade
 
+!!! note
+
+    From ATLAS (`11.6.1.100-W50`) the ATLAS client is on .NET 10, please see [.NET 10 Upgrade](./net10-upgrade.md).
+    The SQL Race API remains on .NET 8.
+
 The ATLAS client (`11.4.4.349-W47`) and SQL RACE (`2.1.25308.1-ci`) is now updated to .NET 8.
 
 Users will need to consider upgrading any custom plugins or scripts they might have written to this framework.

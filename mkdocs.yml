@@ -414,6 +414,7 @@ nav:
       - Migration Guides:
         - .NET 6 Upgrade: developer-resources/atlas/migration/net6-upgrade.md
         - .NET 8 Upgrade: developer-resources/atlas/migration/net8-upgrade.md
+        - .NET 10 Upgrade: developer-resources/atlas/migration/net10-upgrade.md
     - RTA:
       - Introduction: developer-resources/rta/worked-guide/index.md
       - Services Reference:
