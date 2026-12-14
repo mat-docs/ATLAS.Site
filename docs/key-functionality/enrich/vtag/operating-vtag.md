@@ -42,26 +42,19 @@ Intended for race environments using RF telemetry and Ethernet Wirelink.
 
 #### Live Mode Data Capture Point
 
-The data capture point controls when vTAG Server processes incoming live data.
+In live mode, vTAG reads car data from ATLAS while it is still arriving and feeds it into the model. This setting chooses how close to "now" vTAG reads and the model is calculated.
+
+Data comes from several sources (telemetry, different rates and links), and some arrives late. If vTAG reads right at the newest point, it can pick up gaps or out-of-range values and pass bad inputs to the model. Each option below is a different way to stay a little behind "now" so the data is complete when it's read.
 
 | Option | Default | Behaviour |
 |--------|---------|-----------|
-| Coverage Cursor with delay | 2500 ms | Recommended. Prioritises complete and reliable model inputs. |
-| Leading Edge with delay | 5000 ms | Lower latency and closer to real-time operation, but with an increased risk of processing incomplete inputs. |
-| Valid Data Status with timeout | 10000 ms | Optional validation layer. Retries processing until missing or invalid samples become available, or until the timeout expires. |
-
-!!! info "What is the coverage cursor?"
-    The coverage cursor is the time position at which specific user-definable criteria (the Coverage Timeout and Coverage Minimum Percentage settings) have been met.
+| Coverage Cursor with delay (ms) | 2500 ms | vTAG reads up to the coverage cursor minus the delay you set.<br>Coverage cursor: the latest time where ATLAS has data for all parameters, so everything before it is complete. The coverage cursor is the latest point in live data that ATLAS treats as safe to use: it only moves forward once at least 98% of the data packets (by default) have arrived on every stream it checks, or after a 60-second timeout, so data before it is complete while data after it, up to the leading edge, may still be missing. vTAG uses it so the model only gets complete, trustworthy data instead of data with gaps.<br>Why use it: safest choice. The data is complete but slightly older. |
+| Leading Edge with delay (ms) | 5000 ms | vTAG reads up to the leading edge minus the delay you set. Leading edge is the newest timestamp received from any source, even if other parameters haven't caught up yet.<br>Why use it: lower latency (closer to real time). The delay gives slower data time to arrive. If the delay is too small, you risk reading incomplete data. |
+| Valid Data Status with timeout (ms) | 10000 ms | Before using a sample, vTAG checks that it is valid (not "out of range", or "missing"). If it isn't valid, vTAG retries until the timeout runs out, then carries on. This protects against brief gaps in the data. The timeout stops vTAG from waiting forever if the data never arrives. This is more for visualisation, ATLAS will show gaps in the data if packets are missing, vTAG should do the same so the visualisation doesn't interpolate. |
 
 #### ADS Coverage Settings
 
-![Coverage Cursor settings](assets/vtag-coverage-cursor-settings.png)
-
-| Setting | Default | Description |
-|---------|---------|-------------|
-| Coverage Minimum Percentage | 98% | The minimum percentage of quads received before the coverage cursor moves to its next position. |
-| Coverage Timeout | 60 s | The maximum time allowed for the Coverage Minimum Percentage to be reached. The coverage cursor moves to its next position when the timeout is exceeded. |
-| Coverage Cursor Span | 50% | Controls how the coverage cursor is calculated when it is being calculated on an incomplete block, that is, one which is under construction. It is not used when calculating the coverage cursor position on completed blocks of packets. |
+For details of the coverage cursor and its settings, see [Coverage Cursor](../../stream/ads/options.md#coverage-cursor) in the ADS options.
 
 ### Historical Mode
 In Historical Mode you can:
@@ -72,7 +65,7 @@ In Historical Mode you can:
 ![vTAG Server Settings tab in Historic Mode](assets/vtag-settings-historic.png)
 
 #### Calc Period
-Determines how the generated vTAG Server session is organised when processing historical data. The options are:
+Selects the time span of the historical data to process. Choosing Current Lap or Fastest Lap, for example, excludes the rest of the session. The options are:
 
 - Session
 - Current Lap
@@ -89,7 +82,7 @@ Aligns model execution with the timestamp of the first recorded sample.
 ### General Workflow
 1. Choose Live or Historic from the Mode list.
 2. Choose your own IP address (the machine running ATLAS) in Own IP.
-3. In Historical Mode, specify a session name (part used by extension manager). If omitted, the .ssv file name matches the .ssn file.
+3. In Historic Mode, set Type Identifier to the identifier used to distinguish the vTAG output, for example `VTS` in `xxx.VTS.001.ssv`.
 4. Set the options described in the Live Mode or Historical Mode sections above.
 5. Start the model. Channel latency (up to 4s) is considered.
 6. When "Auto reload historic run" is enabled, the .ssv file is loaded automatically after generation.
