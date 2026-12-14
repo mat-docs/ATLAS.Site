@@ -89,7 +89,7 @@ Aligns model execution with the timestamp of the first recorded sample.
 ### General Workflow
 1. Choose Live or Historic from the Mode list.
 2. Choose your own IP address (the machine running ATLAS) in Own IP.
-3. In Historic Mode, specify a session name in Type Identifier (part used by extension manager). If omitted, the .ssv file name matches the .ssn file.
+3. In Historical Mode, specify a session name (part used by extension manager). If omitted, the .ssv file name matches the .ssn file.
 4. Set the options described in the Live Mode or Historical Mode sections above.
 5. Start the model. Channel latency (up to 4s) is considered.
 6. When "Auto reload historic run" is enabled, the .ssv file is loaded automatically after generation.
