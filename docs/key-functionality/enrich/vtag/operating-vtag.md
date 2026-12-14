@@ -24,7 +24,7 @@ In Live Mode you can:
 ![vTAG Server Settings tab in Live Mode](assets/vtag-settings-live.png)
 
 #### Calc Period
-Only available when "Re-run model on cable data" is enabled. Defines how reprocessed cable data is grouped when generating the vTAG Server session. The options are the same as in Historic Mode: Session, Current Lap, Fastest Lap, All Timed Laps and Current Timebase.
+Only available when "Re-run model on cable data" is enabled. Selects the time span of the reprocessed cable data over which the model runs. The options are the same as in Historic Mode: Session, Current Lap, Fastest Lap, All Timed Laps and Current Timebase.
 
 #### Wait for Parameters
 The time vTAG Server waits before processing begins. This gives ADS recorders, PGVs and configuration files time to initialise. The default is 30 s.
