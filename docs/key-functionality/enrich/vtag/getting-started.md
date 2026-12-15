@@ -77,7 +77,7 @@ vtag.build('ModelName', 'PGVVersion', ...
 
 For more information on the build command and its arguments type `help vtag.build` in MATLAB Command Window. 
 
-After running the build command, go to the SMBase folder and find the folder generated with PGVVersion (e.g., `MyFirstVtagApp`). Inside, you will find the generated `.pgv`, `.dtv` and `.dvb` files. To learn more about projects, see [System Monitor](../../configure/system-monitor/projects/index.md) documentation.
+After running the build command, go to the customer base folder and find the folder generated with PGVVersion (e.g., `FE01`). Inside, you will find the generated `.pgv`, `.dtv` and `.dvb` files. To learn more about projects, see [System Monitor](../../configure/system-monitor/projects/index.md) documentation.
 
 ## 4. Reprogram the vECU
 
