@@ -58,22 +58,26 @@ Before building, configure the model:
 1. Open **Model Settings** → **Code Generation**.
 2. On **System Target File** Select **vTAG TLC**.
 3. Under **Build Process > Toolchain** Choose your Microsoft Visual C compiler. 
-4. Click **Ok**.
+4. Under **MCT**, set the following:
+    - **BIOS Interface Version**: select `0004`.
+    - **Target**: select `vTAG`.
+    - **Application**: select your application number.
+5. Click **Ok**.
 
 Run the build command in MATLAB to create the PGV file:
 
 ```matlab
-vtag.build( ...
-     'modelName', 'your_model_name', ...
-     'Application', 9,
-     'PGVVersion', 'MyFirstVtagApp', ...
-     'SMBase', 'path/to/SystemMonitor/base' ...
-);
+vtag.build('ModelName', 'PGVVersion', ...
+    "SMCustomerBase", 'CustomerBase');
 ```
+
+- `ModelName`: Name of Simulink model to build.
+- `PGVVersion`: Version of the PGV, e.g. `'FE01'`.
+- `CustomerBase`: Customer base name as defined in System Monitor, e.g. `'vTAGAPP1_C'`.
 
 For more information on the build command and its arguments type `help vtag.build` in MATLAB Command Window. 
 
-After running the build command, go to the SMBase folder and find the folder generated with PGVVersion (e.g., `MyFirstVtagApp`). Inside, you will find the generated `.pgv`, `.dtv` and `.dvb` files. To learn more about projects, see [System Monitor](../../configure/system-monitor/projects/index.md) documentation.
+After running the build command, go to the customer base folder and find the folder generated with PGVVersion (e.g., `FE01`). Inside, you will find the generated `.pgv`, `.dtv` and `.dvb` files. To learn more about projects, see [System Monitor](../../configure/system-monitor/projects/index.md) documentation.
 
 ## 4. Reprogram the vECU
 
