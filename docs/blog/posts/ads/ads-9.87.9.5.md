@@ -8,7 +8,7 @@ tags:
 ---
 # ATLAS Data Server Release: v9.87.9.5
 
-This release fixes missing high-rate parameters in Multi-Session Offload, several ADS crashes, and a range of SSN2, SQL Race and Dual Recorder issues. It also adds online help and keeps the logged Time of Recording on offloaded sessions.
+This release fixes missing high-rate parameters in Multi-Session Offload, several ADS crashes, and a range of SSN2, SQL Race and Dual Recorder issues. It also adds online help, keeps the logged Time of Recording on offloaded sessions, and updates ADS to use Bridge Service v2.1.6.48.
 
 <!-- more -->
 
@@ -17,6 +17,9 @@ This release fixes missing high-rate parameters in Multi-Session Offload, severa
 [ATLAS Data Server Installer](https://portal.mclarenapplied.com/portal/Downloads/Standalone%20ADS/ADS%209.87.9.5/AtlasDataServer.exe)
 
 ## New Features
+
+### Updated Bridge Service
+ADS now uses [Bridge Service v2.1.6.48](https://docs.atlas.motionapplied.com/blog/2026/12/09/bridge-service-release-v21648/).
 
 ### Online Help
 The Help button, F1 and the Help menu now open the online documentation. The previous offline help is still available from **Help > View Legacy Help**.
