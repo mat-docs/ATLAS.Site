@@ -113,7 +113,7 @@ docker run --rm \
   -e RTA_InfluxUri=http://myhost:8086/ \
   -e RTA_MaxFrequency=100 \
   -p 2690:2690 -p 2691:2691 \
-  mclarenapplied/rta-influxdatasvc
+  atlasplatformdocker/rta-influxdatasvc
 ```
 
 _Earlier versions:_
@@ -125,7 +125,7 @@ docker run --rm \
   -e RTA_InfluxHealthCheckPath=/ping \
   -e RTA_MaxFrequency=100 \
   -p 2690:2690 -p 2691:2691 \
-  mclarenapplied/rta-influxdatasvc
+  atlasplatformdocker/rta-influxdatasvc
 ```
 
 ### Command Line

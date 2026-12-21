@@ -35,7 +35,7 @@ Raw data are mapped onto engineering values using six coefficients in a standard
 
 `eng = (c1 * raw^2 + c2 * raw + c3) / (c4 * raw^2 + c5 * raw + c6)`
 
-A 1:1 conversion therefore has coefficients `[0,1,0, 0,1,0]`.
+A 1:1 conversion therefore has coefficients `[0,1,0, 0,0,1]`.
 This is the default conversion if none is specified.
 
 This example applies a `+5.0` offset:
@@ -61,7 +61,7 @@ This example applies a `+5.0` offset:
                 {
                     new RationalConversionBuilder("offsetExample:demo")
                     {
-                        C1 = 0, C2 = 1, C3 = +5.0, C4 = 0, C5 = 1, C6 = 0
+                        C1 = 0, C2 = 1, C3 = +5.0, C4 = 0, C5 = 0, C6 = 1
                     }
                 }
             }
@@ -74,6 +74,10 @@ This example applies a `+5.0` offset:
     ```json
     {
         "demo": {
+            "rda": {
+                "ownerId": 65535,
+                "support": "notSupported"
+            },
             "tree": {
                 "params": [
                     "offsetExample:demo"
@@ -98,8 +102,8 @@ This example applies a `+5.0` offset:
                             1.0,
                             5.0,
                             0.0,
-                            1.0,
-                            0.0
+                            0.0,
+                            1.0
                         ]
                     }
                 }

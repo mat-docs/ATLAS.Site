@@ -11,16 +11,16 @@ Combined with the [libraries](#nuget-packages) to support [Data Service](../../k
 
 ### Docker
 
-Images are available from [Docker Hub](https://hub.docker.com/u/mclarenapplied):
+Images are available from [Docker Hub](https://hub.docker.com/u/atlasplatformdocker):
 
-* [RTA Server](https://hub.docker.com/r/mclarenapplied/rta-server) &mdash; `mclarenapplied/rta-server`
-* [RTA Session Service](https://hub.docker.com/r/mclarenapplied/rta-sessionsvc) &mdash; `mclarenapplied/rta-sessionsvc`
-* [RTA Config Service](https://hub.docker.com/r/mclarenapplied/rta-configsvc) &mdash; `mclarenapplied/rta-configsvc`
-* [RTA Data Service](https://hub.docker.com/r/mclarenapplied/rta-datasvc) &mdash; `mclarenapplied/rta-datasvc`
-* [RTA Gateway Service](https://hub.docker.com/r/mclarenapplied/rta-gatewaysvc) &mdash; `mclarenapplied/rta-gatewaysvc`
-* [RTA Stream Service](https://hub.docker.com/r/mclarenapplied/rta-streamsvc) &mdash; `mclarenapplied/rta-streamsvc`
-* [RTA Schema Mapping Service](https://hub.docker.com/r/mclarenapplied/rta-schemamappingsvc) &mdash; `mclarenapplied/rta-schemamappingsvc`
-* [RTA Influx Data Service](https://hub.docker.com/r/mclarenapplied/rta-influxdatasvc) &mdash; `mclarenapplied/rta-influxdatasvc`
+* [RTA Server](https://hub.docker.com/r/atlasplatformdocker/rta-server) &mdash; `atlasplatformdocker/rta-server`
+* [RTA Session Service](https://hub.docker.com/r/atlasplatformdocker/rta-sessionsvc) &mdash; `atlasplatformdocker/rta-sessionsvc`
+* [RTA Config Service](https://hub.docker.com/r/atlasplatformdocker/rta-configsvc) &mdash; `atlasplatformdocker/rta-configsvc`
+* [RTA Data Service](https://hub.docker.com/r/atlasplatformdocker/rta-datasvc) &mdash; `atlasplatformdocker/rta-datasvc`
+* [RTA Gateway Service](https://hub.docker.com/r/atlasplatformdocker/rta-gatewaysvc) &mdash; `atlasplatformdocker/rta-gatewaysvc`
+* [RTA Stream Service](https://hub.docker.com/r/atlasplatformdocker/rta-streamsvc) &mdash; `atlasplatformdocker/rta-streamsvc`
+* [RTA Schema Mapping Service](https://hub.docker.com/r/atlasplatformdocker/rta-schemamappingsvc) &mdash; `atlasplatformdocker/rta-schemamappingsvc`
+* [RTA Influx Data Service](https://hub.docker.com/r/atlasplatformdocker/rta-influxdatasvc) &mdash; `atlasplatformdocker/rta-influxdatasvc`
 
 ### Binaries
 

@@ -19,7 +19,7 @@ This service is available as a binary for Windows and Linux, and as a Docker ima
 docker run --rm \
   -e RTA_RedisConnectionString=myredishost \
   -p 80:80 -p 443:443 \
-  mclarenapplied/rta-streamsvc
+  atlasplatformdocker/rta-streamsvc
 ```
 
 ### Command Line

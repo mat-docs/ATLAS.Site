@@ -140,7 +140,7 @@ This sets the data adapter up as a data source on the host machine, named simply
 
     ```yaml hl_lines="16"
     rta-gatewaysvc:
-        image: mclarenapplied/rta-gatewaysvc:latest
+        image: atlasplatformdocker/rta-gatewaysvc:latest
         restart: always
         depends_on:
         - rta-sessionsvc
@@ -161,7 +161,7 @@ This sets the data adapter up as a data source on the host machine, named simply
 
     ```yaml hl_lines="16"
     rta-gatewaysvc:
-        image: mclarenapplied/rta-gatewaysvc:latest
+        image: atlasplatformdocker/rta-gatewaysvc:latest
         restart: always
         depends_on:
         - rta-sessionsvc

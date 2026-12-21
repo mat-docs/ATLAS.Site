@@ -65,7 +65,7 @@ docker run --rm \
   -e RTA_Store=File \
   -e RTA_FilePath=/data \
   -p 2670:2670 -p 2671:2671 -p 2672:2672 \
-  mclarenapplied/rta-datasvc
+  atlasplatformdocker/rta-datasvc
 ```
 
 _Storing data in AWS:_
@@ -75,7 +75,7 @@ docker run --rm \
   -e RTA_AwsS3Bucket=mydatabucket \
   -e RTA_AwsDynamoTable=mydatatable \
   -p 2670:2670 -p 2671:2671 -p 2672:2672 \
-  mclarenapplied/rta-datasvc
+  atlasplatformdocker/rta-datasvc
 ```
 
 ### Command Line

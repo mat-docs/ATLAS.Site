@@ -25,7 +25,7 @@ docker run --rm \
   -e RTA_PostgresSchema=rta_sessions \
   -e RTA_Store=File \
   -p 8080:8080 -p 8081:8081 -p 8082:8082 \
-  mclarenapplied/rta-server
+  atlasplatformdocker/rta-server
 ```
 
 _Storing configuration and data on AWS:_
@@ -38,7 +38,7 @@ docker run --rm \
   -e RTA_AwsS3DataBucket=mydatabucket \
   -e RTA_AwsDynamoDataTable=mydatatable \
   -p 8080:8080 -p 8081:8081 -p 8082:8082 \
-  mclarenapplied/rta-server
+  atlasplatformdocker/rta-server
 ```
 
 ### Command Line

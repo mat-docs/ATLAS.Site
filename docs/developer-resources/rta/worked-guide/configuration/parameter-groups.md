@@ -50,6 +50,10 @@ Apps are the top-level parameter groups. By convention, these typically represen
     ```json
     {
         "hydro": {
+            "rda": {
+                "ownerId": 65535,
+                "support": "notSupported"
+            },
             "desc": "Hydraulics",
             "tree": {
                 "groups": [

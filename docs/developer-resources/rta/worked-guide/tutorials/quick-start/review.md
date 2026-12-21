@@ -167,6 +167,10 @@ The configuration tells ATLAS what data is available, and how to render it.
     ``` json
     {
         "demo": {
+            "rda": {
+                "ownerId": 65535,
+                "support": "notSupported"
+            },
             "tree": {
                 "params": [
                     "alpha:demo",

@@ -34,7 +34,7 @@ This service is a simple database initializer:
 
 ```yaml hl_lines="5"
     rta-sessionsvc-init:
-        image: mclarenapplied/rta-sessionsvc:latest
+        image: atlasplatformdocker/rta-sessionsvc:latest
         environment:
         - RTA_PostgresConnectionString=Host=host.docker.internal; Username=postgres; Password=hunter2;
         entrypoint: ["/app/rta-sessionsvc", "--InitStoreAndExit=true"]
