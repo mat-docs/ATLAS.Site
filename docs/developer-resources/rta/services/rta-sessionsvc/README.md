@@ -20,7 +20,7 @@ docker run --rm \
   -e "RTA_PostgresConnectionString=Server=mydbhost;Port=5432;Database=postgres;User Id=postgres;Password=hunter2;" \
   -e RTA_PostgresSchema=rta_sessions \
   -p 2650:2650 -p 2651:2651 -p 2652:2652 \
-  mclarenapplied/rta-sessionsvc
+  atlasplatformdocker/rta-sessionsvc
 ```
 
 ### Command Line

@@ -87,14 +87,14 @@ Save and edit this script into the directory you created, as `docker-compose.yam
     ```yaml
     services:
         rta-sessionsvc-init:
-            image: mclarenapplied/rta-sessionsvc:latest
+            image: atlasplatformdocker/rta-sessionsvc:latest
             restart: "no"
             environment:
             - RTA_PostgresConnectionString=Host=host.docker.internal; Username=postgres; Password=hunter2;
             entrypoint: ["/app/rta-sessionsvc", "--InitStoreAndExit=true"]
 
         rta-sessionsvc:
-            image: mclarenapplied/rta-sessionsvc:latest
+            image: atlasplatformdocker/rta-sessionsvc:latest
             restart: "always"
             depends_on:
             - rta-sessionsvc-init
@@ -105,7 +105,7 @@ Save and edit this script into the directory you created, as `docker-compose.yam
             - RTA_PostgresConnectionString=Host=host.docker.internal; Username=postgres; Password=hunter2;
 
         rta-configsvc:
-            image: mclarenapplied/rta-configsvc:latest
+            image: atlasplatformdocker/rta-configsvc:latest
             restart: "always"
             ports:
             - "2660:2660"
@@ -117,7 +117,7 @@ Save and edit this script into the directory you created, as `docker-compose.yam
             - RTA_FilePath=/data/rta-configs
 
         rta-datasvc:
-            image: mclarenapplied/rta-datasvc:latest
+            image: atlasplatformdocker/rta-datasvc:latest
             restart: "always"
             ports:
             - "2670:2670"
@@ -129,7 +129,7 @@ Save and edit this script into the directory you created, as `docker-compose.yam
             - RTA_FilePath=/data/rta-data
 
         rta-gatewaysvc:
-            image: mclarenapplied/rta-gatewaysvc:latest
+            image: atlasplatformdocker/rta-gatewaysvc:latest
             restart: "always"
             depends_on:
             - rta-sessionsvc
@@ -148,7 +148,7 @@ Save and edit this script into the directory you created, as `docker-compose.yam
     ```yaml
     services:
         rta-sessionsvc-init:
-            image: mclarenapplied/rta-sessionsvc:latest
+            image: atlasplatformdocker/rta-sessionsvc:latest
             restart: "always"
             environment:
             - RTA_PostgresConnectionString=Host=localhost; Username=postgres; Password=hunter2;
@@ -156,7 +156,7 @@ Save and edit this script into the directory you created, as `docker-compose.yam
             restart: "no"
 
         rta-sessionsvc:
-            image: mclarenapplied/rta-sessionsvc:latest
+            image: atlasplatformdocker/rta-sessionsvc:latest
             restart: "always"
             depends_on:
             - rta-sessionsvc-init
@@ -167,7 +167,7 @@ Save and edit this script into the directory you created, as `docker-compose.yam
             - RTA_PostgresConnectionString=Host=localhost; Username=postgres; Password=hunter2;
 
         rta-configsvc:
-            image: mclarenapplied/rta-configsvc:latest
+            image: atlasplatformdocker/rta-configsvc:latest
             restart: "always"
             ports:
             - "2660:2660"
@@ -179,7 +179,7 @@ Save and edit this script into the directory you created, as `docker-compose.yam
             - RTA_FilePath=/data/rta-configs
 
         rta-datasvc:
-            image: mclarenapplied/rta-datasvc:latest
+            image: atlasplatformdocker/rta-datasvc:latest
             restart: "always"
             ports:
             - "2670:2670"
@@ -191,7 +191,7 @@ Save and edit this script into the directory you created, as `docker-compose.yam
             - RTA_FilePath=/data/rta-data
 
         rta-gatewaysvc:
-            image: mclarenapplied/rta-gatewaysvc:latest
+            image: atlasplatformdocker/rta-gatewaysvc:latest
             restart: "always"
             depends_on:
             - rta-sessionsvc

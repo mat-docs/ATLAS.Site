@@ -111,6 +111,10 @@ The channels must belong to the same app.
     ```json
     {
         "demo": {
+            "rda": {
+                "ownerId": 65535,
+                "support": "notSupported"
+            },
             "tree": {
                 "params": [
                     "param:demo"
@@ -188,6 +192,10 @@ Every parameter must reference a [Conversion](conversions.md), and the Configura
     ```json
     {
         "demo": {
+            "rda": {
+                "ownerId": 65535,
+                "support": "notSupported"
+            },
             "tree": {
                 "params": [
                     "param1:demo",
@@ -275,6 +283,10 @@ There are two ranges:
     ```json
     {
         "demo": {
+            "rda": {
+                "ownerId": 65535,
+                "support": "notSupported"
+            },
             "tree": {
                 "params": [
                     "param:demo"
@@ -362,6 +374,10 @@ Parameter values are formatted using simple C-style format strings &mdash; for e
     ```json
     {
         "demo": {
+            "rda": {
+                "ownerId": 65535,
+                "support": "notSupported"
+            },
             "tree": {
                 "params": [
                     "p1:demo"
@@ -437,6 +453,10 @@ In this example, parameters 1 and 2 units are `"rad"` and `"deg"`, respectively:
     ```json
     {
         "demo": {
+            "rda": {
+                "ownerId": 65535,
+                "support": "notSupported"
+            },
             "tree": {
                 "params": [
                     "p1:demo",
@@ -500,6 +520,10 @@ The offset is applied _after_ conversions.
     ```json
     {
         "demo": {
+            "rda": {
+                "ownerId": 65535,
+                "support": "notSupported"
+            },
             "tree": {
                 "params": [
                     "param:demo"
@@ -584,6 +608,10 @@ This can be used to extract many boolean values or flags from a packed section o
     ```json
     {
         "demo": {
+            "rda": {
+                "ownerId": 65535,
+                "support": "notSupported"
+            },
             "tree": {
                 "params": [
                     "param:demo"

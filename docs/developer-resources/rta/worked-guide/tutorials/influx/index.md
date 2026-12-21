@@ -115,7 +115,7 @@ Modify the `docker-compose.yaml` to add these two extra services:
     mkdir C:\rta\schema-mappings
     ```
 
-    Add the [Schema Mapping Service (rta-schemamappingsvc)](https://hub.docker.com/r/mclarenapplied/rta-schemamappingsvc) and [Influx Data Service (rta-influxdatasvc)](https://hub.docker.com/r/mclarenapplied/rta-influxdatasvc) &mdash; which will be the data adapter for InfluxDB:
+    Add the [Schema Mapping Service (rta-schemamappingsvc)](https://hub.docker.com/r/atlasplatformdocker/rta-schemamappingsvc) and [Influx Data Service (rta-influxdatasvc)](https://hub.docker.com/r/atlasplatformdocker/rta-influxdatasvc) &mdash; which will be the data adapter for InfluxDB:
 
     ```yaml hl_lines="14-24 26-37"
     services:
@@ -132,7 +132,7 @@ Modify the `docker-compose.yaml` to add these two extra services:
                 INFLUXDB_ADMIN_PASSWORD: "admin"
 
         rta-schemamappingsvc:
-            image: mclarenapplied/rta-schemamappingsvc:latest
+            image: atlasplatformdocker/rta-schemamappingsvc:latest
             restart: always
             ports:
             - "2680:2680"
@@ -144,7 +144,7 @@ Modify the `docker-compose.yaml` to add these two extra services:
             - RTA_FilePath=/data/rta-schema-mappings
 
         rta-influxdatasvc:
-            image: mclarenapplied/rta-influxdatasvc:latest
+            image: atlasplatformdocker/rta-influxdatasvc:latest
             restart: always
             depends_on:
             - rta-schemamappingsvc
@@ -169,7 +169,7 @@ Modify the `docker-compose.yaml` to add these two extra services:
     mkdir -p /tmp/rta/schema-mappings
     ```
 
-    Add the [Schema Mapping Service (rta-schemamappingsvc)](https://hub.docker.com/r/mclarenapplied/rta-schemamappingsvc) and [Influx Data Service (rta-influxdatasvc)](https://hub.docker.com/r/mclarenapplied/rta-influxdatasvc) &mdash; which will be the data adapter for InfluxDB:
+    Add the [Schema Mapping Service (rta-schemamappingsvc)](https://hub.docker.com/r/atlasplatformdocker/rta-schemamappingsvc) and [Influx Data Service (rta-influxdatasvc)](https://hub.docker.com/r/atlasplatformdocker/rta-influxdatasvc) &mdash; which will be the data adapter for InfluxDB:
 
     ```yaml hl_lines="14-24 26-37"
     services:
@@ -186,7 +186,7 @@ Modify the `docker-compose.yaml` to add these two extra services:
                 INFLUXDB_ADMIN_PASSWORD: "admin"
 
         rta-schemamappingsvc:
-            image: mclarenapplied/rta-schemamappingsvc:latest
+            image: atlasplatformdocker/rta-schemamappingsvc:latest
             restart: always
             ports:
             - "2680:2680"
@@ -198,7 +198,7 @@ Modify the `docker-compose.yaml` to add these two extra services:
             - RTA_FilePath=/data/rta-schema-mappings
 
         rta-influxdatasvc:
-            image: mclarenapplied/rta-influxdatasvc:latest
+            image: atlasplatformdocker/rta-influxdatasvc:latest
             restart: always
             depends_on:
             - rta-schemamappingsvc
@@ -230,7 +230,7 @@ This sets the data adapter up as a data source, which we will name `rta-influxda
 
 ```yaml hl_lines="8 15"
 rta-gatewaysvc:
-    image: mclarenapplied/rta-gatewaysvc:latest
+    image: atlasplatformdocker/rta-gatewaysvc:latest
     restart: always
     depends_on:
     - rta-sessionsvc

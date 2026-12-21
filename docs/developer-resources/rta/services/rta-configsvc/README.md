@@ -23,7 +23,7 @@ docker run --rm \
   -e RTA_Store=File \
   -e RTA_FilePath=/configs \
   -p 2660:2660 -p 2661:2661 -p 2662:2662 \
-  mclarenapplied/rta-configsvc
+  atlasplatformdocker/rta-configsvc
 ```
 
 _Storing configuration on AWS S3:_
@@ -32,7 +32,7 @@ docker run --rm \
   -e RTA_Store=Aws \
   -e RTA_AwsS3Bucket=my-config-bucket \
   -p 2660:2660 -p 2661:2661 -p 2662:2662 \
-  mclarenapplied/rta-configsvc
+  atlasplatformdocker/rta-configsvc
 ```
 
 ### Command Line

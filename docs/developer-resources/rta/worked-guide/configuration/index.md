@@ -79,9 +79,24 @@ Here is a simple `#!json "demo"` app, published to the Toolkit [Config Service](
 
     Configuration can be published as [JSON](serializing.md#json), which is described by a [JSON schema](../../api/config.schema.json).
 
+    !!! important "Include RDA settings in JSON configuration"
+        If an application in a JSON configuration has no `"rda"` block, ATLAS applies Reduced Data Access (RDA) and hides all of its parameters.
+        Add the following to each application to leave it unlocked:
+
+        ```json
+        "rda": {
+            "ownerId": 65535,
+            "support": "notSupported"
+        }
+        ```
+
     ```json
     {
         "demo": {
+            "rda": {
+                "ownerId": 65535,
+                "support": "notSupported"
+            },
             "tree": {
                 "params": [
                     "param:demo"

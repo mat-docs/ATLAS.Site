@@ -30,7 +30,7 @@ docker run --rm \
   -e RTA_ConfigServiceUri=http://myhost:2660/ \
   -e RTA_DataServiceUris__mydata=http://myhost:2670/ \
   -p 80:80 -p 443:443 \
-  mclarenapplied/rta-gatewaysvc
+  atlasplatformdocker/rta-gatewaysvc
 ```
 
 ### Command Line

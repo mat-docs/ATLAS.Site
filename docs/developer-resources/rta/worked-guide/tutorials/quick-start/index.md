@@ -70,7 +70,7 @@ It provides session management, stores configuration, and can also store and ser
         -e "RTA_PostgresConnectionString=Server=host.docker.internal;Port=5432;Database=postgres;User Id=postgres;Password=hunter2;" `
         -e "RTA_Store=File" `
         -p 8080:8080 -p 8082:8082 `
-        mclarenapplied/rta-server
+        atlasplatformdocker/rta-server
     ```
 
 === "Windows: rta-server.exe"
@@ -124,7 +124,7 @@ It provides session management, stores configuration, and can also store and ser
         -e "RTA_PostgresConnectionString=Server=localhost;Port=5432;Database=postgres;User Id=postgres;Password=hunter2;" \
         -e "RTA_Store=File" \
         -p 8080:8080 -p 8082:8082 \
-        mclarenapplied/rta-server
+        atlasplatformdocker/rta-server
     ```
 
 !!! notes "Docker Notes"

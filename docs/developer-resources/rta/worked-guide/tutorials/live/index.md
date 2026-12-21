@@ -51,7 +51,7 @@ services:
 
 ### Stream Service
 
-Modify the `docker-compose.yaml` to add the [Stream Service](https://hub.docker.com/r/mclarenapplied/rta-streamsvc):
+Modify the `docker-compose.yaml` to add the [Stream Service](https://hub.docker.com/r/atlasplatformdocker/rta-streamsvc):
 
 ```yaml hl_lines="8-14"
 services:
@@ -62,7 +62,7 @@ services:
         - "6379:6379"
 
     rta-streamsvc:
-        image: mclarenapplied/rta-streamsvc:latest
+        image: atlasplatformdocker/rta-streamsvc:latest
         restart: "always"
         ports:
         - "8180:80"

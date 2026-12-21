@@ -307,7 +307,7 @@
 					"required": [ "coeffs" ],
 					"properties": {
 						"coeffs": {
-							"description": "Coefficients in a simple gain and offset linear conversion, where eng = (c1*raw^2 + c2*raw + c3)/(c4*raw^2 + c5*raw + c6). A 1:1 conversion has coefficients [0,1,0,0,1,0].",
+							"description": "Coefficients in a simple gain and offset linear conversion, where eng = (c1*raw^2 + c2*raw + c3)/(c4*raw^2 + c5*raw + c6). A 1:1 conversion has coefficients [0,1,0,0,0,1].",
 							"type": "array",
 							"minItems": 6,
 							"maxItems": 6,

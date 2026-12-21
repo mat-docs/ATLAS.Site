@@ -31,7 +31,7 @@ docker run --rm \
   -e RTA_Store=File \
   -e RTA_FilePath=/data/rta-schema-mappings \
   -p 2680:2680 -p 2682:2682 \
-  mclarenapplied/rta-schemamappingsvc
+  atlasplatformdocker/rta-schemamappingsvc
 ```
 
 _Storing schema mappings on AWS S3:_
@@ -40,7 +40,7 @@ docker run --rm \
   -e RTA_Store=Aws \
   -e RTA_AwsS3Bucket=my-schema-mappings-bucket \
   -p 2680:2680 -p 2682:2682 \
-  mclarenapplied/rta-schemamappingsvc
+  atlasplatformdocker/rta-schemamappingsvc
 ```
 
 ### Command Line
