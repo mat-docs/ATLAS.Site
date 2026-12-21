@@ -71,7 +71,7 @@ Ordinary smoothing wouldn't fix that, because a low-pass filter averages the zer
   <figcaption>Raw readings in grey; the quality-aware water depth in gold.</figcaption>
 </figure>
 
-The same rules raise RTA events: *Water sensor dropout* when more than half the last 30 minutes is missing, *Water sensor blind 6 h* when there's been no valid level for six hours, and *Water level low* when valid readings put the water under 5 cm. Requiring five valid readings means a stray low reading can't move `WaterDepth` on its own. The bridge uses past readings for both live and historical calculations, so the two agree.
+The same rules raise RTA events: *Water sensor dropout* when more than half the last 30 minutes is missing, *Water sensor blind 6 h* when there's been no valid level for six hours, and *Water level low* when valid readings put the water under 5 cm. Taking a median over at least five valid readings makes `WaterDepth` less sensitive to an isolated low reading. The bridge uses past readings for both live and historical calculations, so the two agree.
 
 !!! note "A held reading isn't a fresh reading"
     `WaterDepth` can become stale during a long dropout. It tells us the last estimated level, not what is in the stand now.
